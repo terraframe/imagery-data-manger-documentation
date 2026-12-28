@@ -21,7 +21,7 @@ This standard way of organizing data provides consistency to how data is stored,
 | Site | A site is the top most level of the data hierarchy and includes the location of where the data is collected. |
 | Project | There can be one or more projects within a site. A project defines the operational project that all work is conducted for. |
 | Mission | There can be one or more missions within a project. A mission defines a tactical field operation to collect data in a specific area, for a specific purpose, and within a specific time range. |
-| accessible_support | There is only one accessible_support folder per mission. Accessible_support is a storage folder for supporting data (e.g. documents) that are relevant to the mission. |
+| accessible_support | There is only one accessible_support folder per mission. Accessible_support is a storage folder for supporting data (e.g. documents) that are relevant to the mission. See [Supporting Documents](../field-worker/organizing-data/missions.md#supporting-documents). |
 | Collection | There can be one or more collections within a mission. A collection is where the primary data is organized and operations on that data are made. |
 | Collection: raw | The raw directory of a collection stores the data in its most raw form directly after collection. See the [supported file formats](../field-worker/uploading-data/index.md#supported-file-formats). |
 | Collection: video | The video directory stores videos that are manually uploaded to a collection's video folder. |

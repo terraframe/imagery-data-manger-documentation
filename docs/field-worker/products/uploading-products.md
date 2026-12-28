@@ -63,7 +63,27 @@ DSM and DTM uploads are always processed: IDM converts the file to a COG and gen
 
 ### Reports
 
-Each product row's *Actions* menu also has *Upload report* (or *Reupload report*) for attaching a PDF report to that product, and *Download report* once a report exists.
+You can attach a PDF report, such as a Pix4D quality report, to each product row (*Ptcloud*, *DEM* and *Ortho*) in a product group.
+
+1. Navigate to the products tab of the collection modal. If the collection doesn't have a product group yet, [create one](#product-groups).
+2. If you also have the product itself, [upload it](#upload-a-product) first and wait for the upload to finish.
+3. Click the *Actions* button on the right of the row the report belongs to, and select *Upload report*.
+4. Select the PDF file. The upload starts right away.
+5. Click *Actions* on the same row again. When the report is stored, the menu shows *Reupload report* and *Download report*.
+
+Each row holds one report. The *DEM* row has a single report that covers both the DSM and the DTM. If your report covers several products, upload it to each row where you want it to be available.
+
+To replace a report, select *Reupload report* and choose the new file. The report is always stored as `report.pdf`, so the original file name isn't kept.
+
+:::warning
+
+Upload the product before its report. Uploading an ortho or a point cloud deletes any report already on that row. Uploading a DSM or DTM doesn't delete the report.
+
+Selecting *Remove* (or *Remove All*) on any row, including *DEM*, deletes the report along with the products. Download the report first if you need to keep it.
+
+:::
+
+[Processing a collection](generating-products.md) into an existing product group can also replace your report with IDM's own processing report. To avoid this, use a different *Product name* when you process.
 
 ## Upload Products Without a Collection
 

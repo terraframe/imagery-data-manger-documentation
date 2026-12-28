@@ -31,3 +31,43 @@ Projects and missions are created as part of the [Create Collection](collections
 | Mission | Set the name of the mission. | Yes |
 | Contracting Office | Set the name of the office that is managing the contract for this mission. |  |
 | Vendor | Set the name of the vendor who is collecting the data for this mission. |  |
+
+## Supporting Documents
+
+Each mission has one folder for supporting documents, named *accessible_support*. Use it for files that are relevant to the whole mission, such as flight plans, field notes or permits. You can upload any type of file, and the files don't need to be zipped.
+
+:::info
+
+This folder is shown under *Supporting Data* in the Site Viewer, but it is not the same as the *supporting data* tab of a collection. That tab only lists files stored with the collection's raw data, such as geo location and ground control point files. See [Supporting Data](../uploading-data/supporting-data.md).
+
+:::
+
+### Open the Folder
+
+1. In the Site Viewer sidebar, navigate to the site and project, then click the mission to open it.
+2. Under *Supporting Data*, at the bottom of the list, click *accessible_support*. A window opens with the files in the folder.
+
+### Upload Documents
+
+1. [Open the folder](#open-the-folder).
+2. Drag and drop your files onto the *Drag & Drop File* area – or – click *Browse Files* to select them from your computer. The upload starts right away.
+3. Check that each file appears in the list. Files are listed by name, 10 to a page, so a new file may be on another page.
+
+A file with the same name as one already in the folder replaces it without asking.
+
+:::info
+
+A file named exactly `geo.txt` can't be stored in this folder, because IDM reserves that name for [geo location files](../products/geologger.md). Rename the file before uploading it.
+
+:::
+
+### Download Documents
+
+1. [Open the folder](#open-the-folder).
+2. Click the download icon next to the file you want – or – click *Download all* to download every file in the folder.
+
+### Delete Documents
+
+1. [Open the folder](#open-the-folder).
+2. Click the trash can icon next to the file you want to delete.
+3. Click *Delete* to confirm.

@@ -21,6 +21,19 @@ This error means that none of the files in the archive have a file type the coll
 
 Check the file types in your archive against the [supported file formats](field-worker/uploading-data/index.md#supported-file-formats) for the collection's format. See the [file requirements](field-worker/uploading-data/index.md#file-requirements) for uploads.
 
+### How do I upload a Pix4D quality report?
+
+Open the collection's *products* tab, click *Actions* on the row of the product the report belongs to, and select *Upload report*. The report must be a PDF, and the collection needs a product group first. If you're also uploading the product, upload it before the report. See [Reports](field-worker/products/uploading-products.md#reports).
+
+### How do I upload supporting data files?
+
+It depends on the file:
+
+- **Geo location and ground control point files:** compress the file into a .zip or .tar.gz file, with or without your raw images, and upload it from the collection's *raw* tab. It then appears on the collection's *supporting data* tab.
+- **Other documents, such as flight plans or field notes:** upload them to the mission's *accessible_support* folder, shown under *Supporting Data* when you open the mission in the Site Viewer. See [Supporting Documents](field-worker/organizing-data/missions.md#supporting-documents).
+
+See [Where Should My File Go?](field-worker/uploading-data/supporting-data.md#where-should-my-file-go) for more information.
+
 ### My upload appears to be processing indefinitely. How can I find out if there are any error messages?
 
 All error messages for processing tasks that are accessible from IDM are found by expanding the processing task on the [Workflow Tasks](field-worker/workflow-tasks.md) page. See [Troubleshooting Processing Errors](field-worker/troubleshooting-processing-errors.md) for what each error means and how to fix it.

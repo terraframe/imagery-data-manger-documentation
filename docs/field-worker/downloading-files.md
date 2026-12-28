@@ -21,7 +21,7 @@ The raw images of the collection are downloaded as a single zip file. For LiDAR 
 
 ## Downloading Supporting Data
 
-The *supporting data* tab lists the files that were uploaded with the raw images but are not images, such as a `geo.txt` file.
+The *supporting data* tab lists the files stored with the raw images that are not images, such as a `geo.txt` file. To learn how files get there, see [Supporting Data](uploading-data/supporting-data.md). For documents stored with a mission, see [Supporting Documents](organizing-data/missions.md#supporting-documents).
 
 1. Open a collection and click on the *supporting data* tab.
 2. Click the *Download* button next to the file you want.
