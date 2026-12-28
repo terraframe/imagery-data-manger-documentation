@@ -5,6 +5,8 @@ sidebar_position: 5
 
 Supporting data is the set of files stored with a collection's raw data that aren't raw images or, for LiDAR collections, point clouds. These files are listed on the *supporting data* tab of the [collection modal](../organizing-data/collections.md#the-collection-modal).
 
+![The supporting data tab of a collection, listing the metadata file that IDM creates, with a Download button](img/supporting-data-tab.png)
+
 The *supporting data* tab doesn't have a general upload button. Only a few kinds of files can be stored there. Other files, such as quality reports and field notes, are uploaded in a different place. See [Where Should My File Go?](#where-should-my-file-go)
 
 :::info
@@ -46,7 +48,9 @@ Uploading a new geo location or ground control point file replaces the one alrea
 
 ## Files That Are Skipped
 
-Other files in a raw data upload, such as PDFs, Word documents and spreadsheets, are not stored. IDM skips them and uploads the rest of the archive. Each skipped file is listed under *Show Messages* on the upload's task on the [Workflow Tasks](../workflow-tasks.md) page, with a message that it "is of an unsupported format and will be ignored."
+Other files in a raw data upload, such as PDFs, spreadsheets and sensor log files (for example .json or .obs files), are not stored. IDM skips them and uploads the rest of the archive. Each skipped file is listed under *Show Messages* on the upload's task on the [Workflow Tasks](../workflow-tasks.md) page, with a message that it "is of an unsupported format and will be ignored."
+
+![An upload task with the status Complete With Messages and its messages open, listing .obs and .json files that were ignored because their format is unsupported](img/skipped-files-messages.png)
 
 If the archive contains only files that IDM skips, the whole upload fails. See [Upload Errors](../troubleshooting-processing-errors.md#upload-errors).
 

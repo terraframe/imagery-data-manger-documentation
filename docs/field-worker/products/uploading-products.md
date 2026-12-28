@@ -68,8 +68,12 @@ You can attach a PDF report, such as a Pix4D quality report, to each product row
 1. Navigate to the products tab of the collection modal. If the collection doesn't have a product group yet, [create one](#product-groups).
 2. If you also have the product itself, [upload it](#upload-a-product) first and wait for the upload to finish.
 3. Click the *Actions* button on the right of the row the report belongs to, and select *Upload report*.
+
+   ![The Actions menu open on the Ortho row of a product group, with the Remove and Upload report options](img/upload-report-menu.png)
 4. Select the PDF file. The upload starts right away.
 5. Click *Actions* on the same row again. When the report is stored, the menu shows *Reupload report* and *Download report*.
+
+   ![The Actions menu open on the Ortho row of a product group that has a report, with the Remove, Reupload report and Download report options](img/reupload-report-menu.png)
 
 Each row holds one report. The *DEM* row has a single report that covers both the DSM and the DTM. If your report covers several products, upload it to each row where you want it to be available.
 

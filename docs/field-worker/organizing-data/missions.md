@@ -47,10 +47,14 @@ This folder is shown under *Supporting Data* in the Site Viewer, but it is not t
 1. In the Site Viewer sidebar, navigate to the site and project, then click the mission to open it.
 2. Under *Supporting Data*, at the bottom of the list, click *accessible_support*. A window opens with the files in the folder.
 
+   ![The Supporting Data section at the bottom of the Site Viewer sidebar for a mission, with the accessible_support folder](img/accessible-support-folder.png)
+
 ### Upload Documents
 
 1. [Open the folder](#open-the-folder).
 2. Drag and drop your files onto the *Drag & Drop File* area – or – click *Browse Files* to select them from your computer. The upload starts right away.
+
+   ![The accessible_support window, with an uploaded file, its download and trash can icons, the Drag & Drop File area and the Download all button](img/accessible-support-window.png)
 3. Check that each file appears in the list. Files are listed by name, 10 to a page, so a new file may be on another page.
 
 A file with the same name as one already in the folder replaces it without asking.
